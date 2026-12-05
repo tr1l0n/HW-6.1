@@ -1,0 +1,1 @@
+import{c as e,o as t,t as n}from"./index-D-XwXEPp.js";var r=n(),i=({movies:n})=>{let i=e();return(0,r.jsxs)(`ul`,{children:[`Trending today`,n.map(e=>(0,r.jsx)(`li`,{children:(0,r.jsx)(t,{to:`/movies/${e.id}`,state:{from:i},children:e.original_title})},e.id))]})},a=({movies:e})=>(0,r.jsx)(i,{movies:e});export{a as default};
