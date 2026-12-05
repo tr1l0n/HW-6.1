@@ -1,0 +1,10 @@
+.sect{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: start;
+    padding-left: 40px;
+    align-items: center;
+    gap: 30px;
+    border: 1px solid black;
+}
