@@ -5,11 +5,11 @@ export const SearchBar = ({ onSearch }) => {
     const handleSubmit = e => {
         e.preventDefault();
         onSearch(query);
-        e.currentTarget.reset()
+        setQuery("");
     }
     return (
         <form onSubmit={handleSubmit}>
-            <input type="text" value={query} onChange={(e)=> setQuery(e.target.value)}/>
+            <input type="text" value={query} onChange={(e)=> setQuery(e.target.value)} required/>
             <button type="submit">Search</button>
         </form>
     )

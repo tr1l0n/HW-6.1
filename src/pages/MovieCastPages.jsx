@@ -1,4 +1,4 @@
-import { Cast } from "../components/Cast/Cast"
+import { Cast } from "../components/Cast"
 
 const MovieCastPages = () => {
     return (

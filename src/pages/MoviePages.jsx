@@ -1,6 +1,6 @@
 import { useSearchParams } from "react-router"
-import { MovieList } from "../components/MovieList/MovieList"
-import { SearchBar } from "../components/SearchBar/SearchBar"
+import { MovieList } from "../components/MovieList"
+import { SearchBar } from "../components/SearchBar"
 import { useEffect, useState } from "react"
 import { fetchMovies } from "../services/moviesApi"
 

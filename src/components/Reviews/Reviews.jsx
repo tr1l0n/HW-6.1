@@ -1,6 +1,7 @@
-import { fetchMovieReviews } from "../../services/moviesApi";
+import { fetchMovieReviews } from "@/services/moviesApi";
 import { useState,useEffect } from "react";
 import { useParams } from "react-router";
+import s from './reviews.module.css'
 const Reviews = () => {
       const [reviews, setReviews] = useState([]);
       const { movieId } = useParams();
@@ -14,10 +15,10 @@ const Reviews = () => {
     console.log(reviews);
     return (
         <>
-            <ul style={{display:"flex",flexDirection:"column",gap:"20px"}}>
+            <ul className={s.list}>
                 {reviews.map(({ author, id, content }) => (
                     <li key={id}>
-                        <h1 style={{fontSize:"20px"}}>{author}:</h1>
+                        <h1 className={ s.text}>{author}:</h1>
                         <p>{content}</p>
                     </li>
                 ))}

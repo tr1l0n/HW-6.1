@@ -8,3 +8,11 @@
     gap: 30px;
     border: 1px solid black;
 }
+.isActive{ 
+    color: red;
+    font-size: 20px;
+}
+.notActive{
+    color: blue;
+    font-size: 14px;
+}

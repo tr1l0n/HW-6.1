@@ -1,9 +1,12 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation,  useParams } from "react-router"
-import { fetchMovieById } from "../../services/moviesApi";
-
+import { fetchMovieById } from "@/services/moviesApi";
+import s from './movie.module.css'
 export const Movie = () => {
-    const location = useLocation();
+  const location = useLocation();
+  const [loc, setLoc] = useState(() => location.state.from);
+  console.log(loc);
+  
     const [movie, setMovie] = useState({});
     const { movieId } = useParams();
     useEffect(() => {
@@ -16,15 +19,9 @@ export const Movie = () => {
     
     return (
       <>
-        <Link to={location?.state?.from}>Go back</Link>
+        <Link to={loc}>Go back</Link>
         <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: "40px",
-            borderBottom: "1px solid black",
-            paddingBottom: "30px",
-          }}
+          className={s.list}
         >
           <img
             src={`https://image.tmdb.org/t/p/w342${movie.poster_path}`}

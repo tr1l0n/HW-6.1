@@ -1,23 +1,19 @@
-import { Outlet,Link } from "react-router"
-import { Movie } from "../components/Movie/Movie"
-
- const MovieInfoPages = () => {
+import { Outlet,Link, useLocation } from "react-router"
+import { Movie } from "../components/Movie"
+import s from './movieinfopages.module.css'
+const MovieInfoPages = () => {
+  const location = useLocation();
      return (
        <>
          <Movie />
-         <div style={{ border: "1px solid black", height: "100px" }}>
+         <div className={s.line}>
            <p>Additional Information</p>
            <div
-             style={{
-               display: "flex",
-               gap: "10px",
-               padding: "10px",
-               flexDirection: "Column",
-             }}
+             className={s.list}
            >
              {" "}
-             <Link to={`cast`}>Cast</Link>
-             <Link to={`reviews`}>Reviews</Link>
+             <Link to={`cast`} state={{from:location}}>Cast</Link>
+             <Link to={`reviews`} state={{from:location}}>Reviews</Link>
            </div>
          </div>
          <Outlet />

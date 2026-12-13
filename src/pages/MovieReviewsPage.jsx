@@ -1,4 +1,4 @@
-import Reviews from "../components/Reviews/Reviews"
+import Reviews from "../components/Reviews"
 const MovieReviewsPage = () => {
     return (
         <Reviews/>

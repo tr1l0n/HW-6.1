@@ -1,0 +1,7 @@
+.list{
+    display: flex;
+            align-items: center;
+            gap: 40px;
+            border-bottom: 1px solid black;
+            padding-bottom: 30px
+}
